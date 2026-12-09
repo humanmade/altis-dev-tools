@@ -132,7 +132,7 @@ LOCK_FILE=./composer.lock PKG=altis/cms .github/workflows/tests/ci-version-resol
 COMPOSER_JSON=./composer.json FALLBACK=8.4 .github/workflows/tests/ci-php-detection.sh --eval
 ```
 
-Each script duplicates the shell logic from `module-ci.yml`/`altis-ci.yml`. A shared source file would not work because the reusable workflow's `actions/checkout@v4` checks out the caller's repo, not this one. The YAML steps carry comments pointing at these scripts to flag drift on review.
+Each script duplicates the shell logic from `module-ci.yml`/`altis-ci.yml`. A shared source file would not work because the reusable workflow's `actions/checkout` step checks out the caller's repo, not this one. The YAML steps carry comments pointing at these scripts to flag drift on review.
 
 ## CI bootstrap guard
 
